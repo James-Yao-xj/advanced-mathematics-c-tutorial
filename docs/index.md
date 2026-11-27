@@ -7,6 +7,11 @@
 日期为资料最近更新日期（北京时间）。
 
 <div class="resource-list">
+  <a class="resource-card" href="handouts/高等数学C-阶段测试5题解析.pdf">
+    <strong>阶段测试 5 题：详细解析</strong>
+    <span>PDF · 5 页 · 红色解答 · 含评分建议</span>
+    <span>更新于 <time datetime="2026-11-27">2026-11-27</time></span>
+  </a>
   <a class="resource-card" href="handouts/高等数学C-阶段测试5题.pdf">
     <strong>阶段测试：前三章与积分方法</strong>
     <span>PDF · 2 页 · 5 题 · 100 分 · 建议 45 分钟</span>
