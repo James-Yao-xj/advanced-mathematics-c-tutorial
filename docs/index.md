@@ -7,6 +7,26 @@
 日期为资料最近更新日期（北京时间）。
 
 <div class="resource-list">
+  <a class="resource-card" href="handouts/高等数学C-定积分与泰勒应用-学生版.pdf">
+    <strong>定积分与泰勒应用：学生版</strong>
+    <span>PDF · 10 页 · 两小时课程 · 10 组例题</span>
+    <span>更新于 <time datetime="2026-11-29">2026-11-29</time></span>
+  </a>
+  <a class="resource-card" href="handouts/高等数学C-定积分与泰勒应用-教师版.pdf">
+    <strong>定积分与泰勒应用：教师版</strong>
+    <span>PDF · 10 页 · 红色解析与讲授要点</span>
+    <span>更新于 <time datetime="2026-11-29">2026-11-29</time></span>
+  </a>
+  <a class="resource-card" href="handouts/高等数学C-定积分与泰勒应用-45分钟小测.pdf">
+    <strong>定积分与泰勒应用：45 分钟小测</strong>
+    <span>PDF · 3 页 · 5 题 · 100 分</span>
+    <span>更新于 <time datetime="2026-11-29">2026-11-29</time></span>
+  </a>
+  <a class="resource-card" href="handouts/高等数学C-定积分与泰勒应用-小测解析.pdf">
+    <strong>定积分与泰勒应用：小测解析</strong>
+    <span>PDF · 3 页 · 答案与评分建议</span>
+    <span>更新于 <time datetime="2026-11-29">2026-11-29</time></span>
+  </a>
   <a class="resource-card" href="handouts/高等数学C-阶段测试5题解析.pdf">
     <strong>阶段测试 5 题：详细解析</strong>
     <span>PDF · 5 页 · 红色解答 · 含评分建议</span>
